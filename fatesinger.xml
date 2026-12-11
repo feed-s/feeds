@@ -2,9 +2,28 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fatesinger.com/</id>
     <title>大发贱志</title>
-    <updated>2026-12-10T21:17:50.962Z</updated>
+    <updated>2026-12-11T22:21:02.637Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://fatesinger.com/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[WordPress 主题 Neon]]></title>
+        <id>https://fatesinger.com/106682</id>
+        <link href="https://fatesinger.com/106682"/>
+        <updated>2026-12-11T22:20:45.861Z</updated>
+        <content type="html"><![CDATA[<h2 class="block-title" itemprop="headline">
+            <a href="https://fatesinger.com/106682" aria-label="WordPress 主题 Neon" title="WordPress 主题 Neon">WordPress 主题 Neon</a>
+        </h2>
+        <div class="block-snippet" itemprop="about">
+            Worpdress 主题 Neon
+当前版本1.0.0，最后更新日期2026/12/11。
+依然不是区块主题，颜色选择了最新的潘通年度色。
+项目地址
+...        </div>
+        <div class="block-postMeta">
+            <a href="https://fatesinger.com/themes" rel="category tag">WordPress 主题</a>            <span class="middotDivider"></span>
+            <time itemprop="datePublished" datetime="2026-12-11T17:22:09+08:00">发布于 12 小时前</time>
+        </div>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[斯洛伐克打卡]]></title>
         <id>https://fatesinger.com/106569</id>
@@ -23,7 +42,7 @@
         </div>
         <div class="block-postMeta">
             <a href="https://fatesinger.com/getaway" rel="category tag">逍遥游</a>            <span class="middotDivider"></span>
-            <time itemprop="datePublished" datetime="2026-11-14T23:13:57+08:00">发布于 26 天前</time>
+            <time itemprop="datePublished" datetime="2026-11-14T23:13:57+08:00">发布于 27 天前</time>
         </div>]]></content>
     </entry>
     <entry>
@@ -43,7 +62,7 @@ Hauptwache 站口
 14 路电车，车身贴的是去土耳其...        </div>
         <div class="block-postMeta">
             <a href="https://fatesinger.com/travel" rel="category tag">足迹</a>            <span class="middotDivider"></span>
-            <time itemprop="datePublished" datetime="2026-11-14T23:08:21+08:00">发布于 26 天前</time>
+            <time itemprop="datePublished" datetime="2026-11-14T23:08:21+08:00">发布于 27 天前</time>
         </div>]]></content>
     </entry>
     <entry>
@@ -60,7 +79,7 @@ Zürich
 天还没全黑，站台已经亮灯了。刚好一辆白车从...        </div>
         <div class="block-postMeta">
             <a href="https://fatesinger.com/still-walking" rel="category tag">步履不停</a>            <span class="middotDivider"></span>
-            <time itemprop="datePublished" datetime="2026-11-14T23:06:19+08:00">发布于 26 天前</time>
+            <time itemprop="datePublished" datetime="2026-11-14T23:06:19+08:00">发布于 27 天前</time>
         </div>]]></content>
     </entry>
     <entry>
@@ -82,7 +101,7 @@ Zürich
 南康河老铁桥。桥面挺窄，摩托车倒是照样来来...        </div>
         <div class="block-postMeta">
             <a href="https://fatesinger.com/getaway" rel="category tag">逍遥游</a>            <span class="middotDivider"></span>
-            <time itemprop="datePublished" datetime="2026-11-11T22:18:59+08:00">发布于 29 天前</time>
+            <time itemprop="datePublished" datetime="2026-11-11T22:18:59+08:00">发布于 1月前</time>
         </div>]]></content>
     </entry>
     <entry>
@@ -146,35 +165,6 @@ Zürich
         <div class="block-postMeta">
             <a href="https://fatesinger.com/reviews" rel="category tag">Reviews</a>            <span class="middotDivider"></span>
             <time itemprop="datePublished" datetime="2026-10-09T19:22:03+08:00">发布于 2月前</time>
-        </div>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[东京散记]]></title>
-        <id>https://fatesinger.com/105681</id>
-        <link href="https://fatesinger.com/105681"/>
-        <updated>2026-10-09T12:05:07.720Z</updated>
-        <content type="html"><![CDATA[<h2 class="block-title" itemprop="headline">
-            <a href="https://fatesinger.com/105681" aria-label="东京散记" title="东京散记">东京散记</a>
-        </h2>
-        <div class="block-snippet" itemprop="about">
-            京都站新干线星巴克
-出站第一眼
-樱花妹
-东京
-餐厅
-醉手羽
-东京塔
-内透
-拍摄黑白
-最繁忙的十字路口
-涩谷
-光腿
-涩谷
-涩谷
-东京...        </div>
-        <div class="block-postMeta">
-            <a href="https://fatesinger.com/getaway" rel="category tag">逍遥游</a>            <span class="middotDivider"></span>
-            <time itemprop="datePublished" datetime="2026-10-09T19:21:28+08:00">发布于 2月前</time>
         </div>]]></content>
     </entry>
 </feed>
