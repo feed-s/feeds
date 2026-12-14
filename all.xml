@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://feed-s.github.io/feeds/all.xml</id>
     <title>Combined feed</title>
-    <updated>2026-12-13T20:18:24.368Z</updated>
+    <updated>2026-12-14T23:18:38.846Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <entry>
         <title type="html"><![CDATA[Comparing kubernetes yaml files (Tristram)]]></title>
@@ -5809,7 +5809,7 @@
 ...        </div>
         <div class="block-postMeta">
             <a href="https://fatesinger.com/themes" rel="category tag">WordPress 主题</a>            <span class="middotDivider"></span>
-            <time itemprop="datePublished" datetime="2026-12-11T17:22:09+08:00">发布于 2 天前</time>
+            <time itemprop="datePublished" datetime="2026-12-11T17:22:09+08:00">发布于 3 天前</time>
         </div>]]></content>
     </entry>
     <entry>
@@ -5830,7 +5830,7 @@
         </div>
         <div class="block-postMeta">
             <a href="https://fatesinger.com/getaway" rel="category tag">逍遥游</a>            <span class="middotDivider"></span>
-            <time itemprop="datePublished" datetime="2026-11-14T23:13:57+08:00">发布于 29 天前</time>
+            <time itemprop="datePublished" datetime="2026-11-14T23:13:57+08:00">发布于 1月前</time>
         </div>]]></content>
     </entry>
     <entry>
@@ -5850,7 +5850,7 @@ Hauptwache 站口
 14 路电车，车身贴的是去土耳其...        </div>
         <div class="block-postMeta">
             <a href="https://fatesinger.com/travel" rel="category tag">足迹</a>            <span class="middotDivider"></span>
-            <time itemprop="datePublished" datetime="2026-11-14T23:08:21+08:00">发布于 29 天前</time>
+            <time itemprop="datePublished" datetime="2026-11-14T23:08:21+08:00">发布于 1月前</time>
         </div>]]></content>
     </entry>
     <entry>
@@ -5867,7 +5867,7 @@ Zürich
 天还没全黑，站台已经亮灯了。刚好一辆白车从...        </div>
         <div class="block-postMeta">
             <a href="https://fatesinger.com/still-walking" rel="category tag">步履不停</a>            <span class="middotDivider"></span>
-            <time itemprop="datePublished" datetime="2026-11-14T23:06:19+08:00">发布于 29 天前</time>
+            <time itemprop="datePublished" datetime="2026-11-14T23:06:19+08:00">发布于 1月前</time>
         </div>]]></content>
     </entry>
     <entry>
@@ -6109,7 +6109,7 @@ Zürich
         <title type="html"><![CDATA[OpenWrt-Life 从入门到精通开源路由器日常固件 (爱一枝梅)]]></title>
         <id>https://iyzm.net/openwrt/47.html</id>
         <link href="https://iyzm.net/openwrt/47.html"/>
-        <updated>2026-12-13T20:18:16.676Z</updated>
+        <updated>2026-12-14T23:18:31.352Z</updated>
         <content type="html"><![CDATA[<div class="post-image">
 						
 						<a href="https://iyzm.net/openwrt/47.html">
@@ -6128,7 +6128,7 @@ Zürich
         <title type="html"><![CDATA[两性关系之恋爱关系入门 (爱一枝梅)]]></title>
         <id>https://iyzm.net/life/3818.html</id>
         <link href="https://iyzm.net/life/3818.html"/>
-        <updated>2026-12-13T20:18:16.676Z</updated>
+        <updated>2026-12-14T23:18:31.353Z</updated>
         <content type="html"><![CDATA[<div class="post-image">
 						
 						<a href="https://iyzm.net/life/3818.html">
@@ -6147,7 +6147,7 @@ Zürich
         <title type="html"><![CDATA[两性关系之婚姻关系入门 (爱一枝梅)]]></title>
         <id>https://iyzm.net/life/3796.html</id>
         <link href="https://iyzm.net/life/3796.html"/>
-        <updated>2026-12-13T20:18:16.676Z</updated>
+        <updated>2026-12-14T23:18:31.359Z</updated>
         <content type="html"><![CDATA[<div class="post-image">
 						
 						<a href="https://iyzm.net/life/3796.html">
@@ -6166,7 +6166,7 @@ Zürich
         <title type="html"><![CDATA[Ubuntu 22.04 安装 Nvidia 显卡驱动教程 (爱一枝梅)]]></title>
         <id>https://iyzm.net/linux/3727.html</id>
         <link href="https://iyzm.net/linux/3727.html"/>
-        <updated>2026-12-13T20:18:16.676Z</updated>
+        <updated>2026-12-14T23:18:31.359Z</updated>
         <content type="html"><![CDATA[<div class="post-image">
 						
 						<a href="https://iyzm.net/linux/3727.html">
@@ -6185,7 +6185,7 @@ Zürich
         <title type="html"><![CDATA[神奇的国家之中国特色初步解析 (爱一枝梅)]]></title>
         <id>https://iyzm.net/life/3653.html</id>
         <link href="https://iyzm.net/life/3653.html"/>
-        <updated>2026-12-13T20:18:16.677Z</updated>
+        <updated>2026-12-14T23:18:31.360Z</updated>
         <content type="html"><![CDATA[<div class="post-image">
 						
 						<a href="https://iyzm.net/life/3653.html">
@@ -6204,7 +6204,7 @@ Zürich
         <title type="html"><![CDATA[中国特色解析，中国与美国的总体概览对比。 (爱一枝梅)]]></title>
         <id>https://iyzm.net/life/3446.html</id>
         <link href="https://iyzm.net/life/3446.html"/>
-        <updated>2026-12-13T20:18:16.678Z</updated>
+        <updated>2026-12-14T23:18:31.360Z</updated>
         <content type="html"><![CDATA[<div class="post-image">
 						
 						<a href="https://iyzm.net/life/3446.html">
@@ -6223,7 +6223,7 @@ Zürich
         <title type="html"><![CDATA[优秀的无损音视频剪辑软件 LosslessCut (爱一枝梅)]]></title>
         <id>https://iyzm.net/windows/3375.html</id>
         <link href="https://iyzm.net/windows/3375.html"/>
-        <updated>2026-12-13T20:18:16.679Z</updated>
+        <updated>2026-12-14T23:18:31.360Z</updated>
         <content type="html"><![CDATA[<div class="post-image">
 						
 						<a href="https://iyzm.net/windows/3375.html">
@@ -6242,7 +6242,7 @@ Zürich
         <title type="html"><![CDATA[OpenWrt 防火墙配置入门指南 (爱一枝梅)]]></title>
         <id>https://iyzm.net/openwrt/3313.html</id>
         <link href="https://iyzm.net/openwrt/3313.html"/>
-        <updated>2026-12-13T20:18:16.680Z</updated>
+        <updated>2026-12-14T23:18:31.361Z</updated>
         <content type="html"><![CDATA[<div class="post-image">
 						
 						<a href="https://iyzm.net/openwrt/3313.html">
@@ -6261,7 +6261,7 @@ Zürich
         <title type="html"><![CDATA[OpenWrt IPv6 设置与 DHCPv6 设置入门指南 (爱一枝梅)]]></title>
         <id>https://iyzm.net/openwrt/3308.html</id>
         <link href="https://iyzm.net/openwrt/3308.html"/>
-        <updated>2026-12-13T20:18:16.682Z</updated>
+        <updated>2026-12-14T23:18:31.363Z</updated>
         <content type="html"><![CDATA[<div class="post-image">
 						
 						<a href="https://iyzm.net/openwrt/3308.html">
@@ -6280,7 +6280,7 @@ Zürich
         <title type="html"><![CDATA[中国求职面试参考指南-生活经验 (爱一枝梅)]]></title>
         <id>https://iyzm.net/life/3077.html</id>
         <link href="https://iyzm.net/life/3077.html"/>
-        <updated>2026-12-13T20:18:16.682Z</updated>
+        <updated>2026-12-14T23:18:31.364Z</updated>
         <content type="html"><![CDATA[<div class="post-image">
 						
 						<a href="https://iyzm.net/life/3077.html">
@@ -6299,7 +6299,7 @@ Zürich
         <title type="html"><![CDATA[Windows 平台优秀的全功能下载工具 Motrix/imFile (爱一枝梅)]]></title>
         <id>https://iyzm.net/windows/3237.html</id>
         <link href="https://iyzm.net/windows/3237.html"/>
-        <updated>2026-12-13T20:18:16.684Z</updated>
+        <updated>2026-12-14T23:18:31.365Z</updated>
         <content type="html"><![CDATA[<div class="post-image">
 						
 						<a href="https://iyzm.net/windows/3237.html">
