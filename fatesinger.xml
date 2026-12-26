@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fatesinger.com/</id>
     <title>大发贱志</title>
-    <updated>2026-12-25T22:10:02.753Z</updated>
+    <updated>2026-12-26T11:55:14.074Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://fatesinger.com/favicon.ico</icon>
     <entry>
@@ -21,7 +21,7 @@
 ...        </div>
         <div class="block-postMeta">
             <a href="https://fatesinger.com/themes" rel="category tag">WordPress 主题</a>            <span class="middotDivider"></span>
-            <time itemprop="datePublished" datetime="2026-12-11T17:22:09+08:00">发布于 14 天前</time>
+            <time itemprop="datePublished" datetime="2026-12-11T17:22:09+08:00">发布于 15 天前</time>
         </div>]]></content>
     </entry>
     <entry>
