@@ -2,11 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://szclsya.me/zh-cn/posts/</id>
     <title>Leo's Field</title>
-    <updated>2026-12-31T13:27:27.228Z</updated>
+    <updated>2026-12-31T22:50:34.307Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://szclsya.me/zh-cn/posts/favicon.ico</icon>
     <entry>
-        <title type="html"><![CDATA[回望 2025：赛博锅炉工]]></title>
+        <title type="html"><![CDATA[0]]></title>
         <id>https://szclsya.me/zh-cn/posts/life/2025-recap/</id>
         <link href="https://szclsya.me/zh-cn/posts/life/2025-recap/"/>
         <updated>2026-02-10T06:45:38.023Z</updated>
@@ -15,13 +15,13 @@
               <div class="hide-on-wide" style="display: inline"></div>
             </div>
             <a class="item-content no-dot" href="https://szclsya.me/zh-cn/posts/life/2025-recap/">
-              <h1 class="item-title">回望 2025：赛博锅炉工</h1>
+              <h2 class="item-title">回望 2025：赛博锅炉工</h2>
               <p class="item-description">Status quo and Procrastination</p>
               <div class="badge hide-on-narrowest"></div>
             </a>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[回望 2024：漂泊]]></title>
+        <title type="html"><![CDATA[1]]></title>
         <id>https://szclsya.me/zh-cn/posts/life/2024-recap/</id>
         <link href="https://szclsya.me/zh-cn/posts/life/2024-recap/"/>
         <updated>2025-01-03T05:44:06.976Z</updated>
@@ -30,13 +30,13 @@
               <div class="hide-on-wide" style="display: inline"></div>
             </div>
             <a class="item-content no-dot" href="https://szclsya.me/zh-cn/posts/life/2024-recap/">
-              <h1 class="item-title">回望 2024：漂泊</h1>
+              <h2 class="item-title">回望 2024：漂泊</h2>
               <p class="item-description">日子在日历的方格中流逝</p>
               <div class="badge hide-on-narrowest"></div>
             </a>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[发邮件，但只用 netcat]]></title>
+        <title type="html"><![CDATA[2]]></title>
         <id>https://szclsya.me/zh-cn/posts/net/send-email-with-netcat/</id>
         <link href="https://szclsya.me/zh-cn/posts/net/send-email-with-netcat/"/>
         <updated>2024-07-06T05:44:31.467Z</updated>
@@ -45,13 +45,13 @@
               <div class="hide-on-wide" style="display: inline"><span style="margin-right: .4em">net</span><span style="margin-right: .4em">linux</span></div>
             </div>
             <a class="item-content no-dot" href="https://szclsya.me/zh-cn/posts/net/send-email-with-netcat/">
-              <h1 class="item-title">发邮件，但只用 netcat</h1>
+              <h2 class="item-title">发邮件，但只用 netcat</h2>
               <p class="item-description">又：为什么纯文本协议是好文明</p>
               <div class="badge hide-on-narrowest"><span>net</span><span>linux</span></div>
             </a>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[ZFS 入门指北：维护与灾难恢复]]></title>
+        <title type="html"><![CDATA[3]]></title>
         <id>https://szclsya.me/zh-cn/posts/storage/zfs-maintenance/</id>
         <link href="https://szclsya.me/zh-cn/posts/storage/zfs-maintenance/"/>
         <updated>2024-04-23T17:44:47.096Z</updated>
@@ -60,13 +60,13 @@
               <div class="hide-on-wide" style="display: inline"><span style="margin-right: .4em">linux</span><span style="margin-right: .4em">filesystem</span></div>
             </div>
             <a class="item-content no-dot" href="https://szclsya.me/zh-cn/posts/storage/zfs-maintenance/">
-              <h1 class="item-title">ZFS 入门指北：维护与灾难恢复</h1>
+              <h2 class="item-title">ZFS 入门指北：维护与灾难恢复</h2>
               <p class="item-description">如果运气不太好...</p>
               <div class="badge hide-on-narrowest"><span>linux</span><span>filesystem</span></div>
             </a>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[ZFS 入门指北：性能调优]]></title>
+        <title type="html"><![CDATA[4]]></title>
         <id>https://szclsya.me/zh-cn/posts/storage/zfs-tuning/</id>
         <link href="https://szclsya.me/zh-cn/posts/storage/zfs-tuning/"/>
         <updated>2024-01-19T05:44:21.809Z</updated>
@@ -75,13 +75,13 @@
               <div class="hide-on-wide" style="display: inline"><span style="margin-right: .4em">linux</span><span style="margin-right: .4em">filesystem</span></div>
             </div>
             <a class="item-content no-dot" href="https://szclsya.me/zh-cn/posts/storage/zfs-tuning/">
-              <h1 class="item-title">ZFS 入门指北：性能调优</h1>
+              <h2 class="item-title">ZFS 入门指北：性能调优</h2>
               <p class="item-description">再榨点性能出来！</p>
               <div class="badge hide-on-narrowest"><span>linux</span><span>filesystem</span></div>
             </a>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[回望 2023：又是一扇门]]></title>
+        <title type="html"><![CDATA[5]]></title>
         <id>https://szclsya.me/zh-cn/posts/life/2023-recap/</id>
         <link href="https://szclsya.me/zh-cn/posts/life/2023-recap/"/>
         <updated>2024-01-02T17:44:38.434Z</updated>
@@ -90,13 +90,13 @@
               <div class="hide-on-wide" style="display: inline"></div>
             </div>
             <a class="item-content no-dot" href="https://szclsya.me/zh-cn/posts/life/2023-recap/">
-              <h1 class="item-title">回望 2023：又是一扇门</h1>
+              <h2 class="item-title">回望 2023：又是一扇门</h2>
               <p class="item-description">Like a proud wolf alone in the dark, with eyes that watch the world</p>
               <div class="badge hide-on-narrowest"></div>
             </a>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[回望 2022：梦想与现实]]></title>
+        <title type="html"><![CDATA[6]]></title>
         <id>https://szclsya.me/zh-cn/posts/life/2022-recap/</id>
         <link href="https://szclsya.me/zh-cn/posts/life/2022-recap/"/>
         <updated>2023-02-25T22:11:26.518Z</updated>
@@ -105,13 +105,13 @@
               <div class="hide-on-wide" style="display: inline"></div>
             </div>
             <a class="item-content no-dot" href="https://szclsya.me/zh-cn/posts/life/2022-recap/">
-              <h1 class="item-title">回望 2022：梦想与现实</h1>
+              <h2 class="item-title">回望 2022：梦想与现实</h2>
               <p class="item-description">Cold fire clenched to my heart, in the blue of night</p>
               <div class="badge hide-on-narrowest"></div>
             </a>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[ZFS 入门指北：规划与创建存储池]]></title>
+        <title type="html"><![CDATA[7]]></title>
         <id>https://szclsya.me/zh-cn/posts/storage/zfs-setup/</id>
         <link href="https://szclsya.me/zh-cn/posts/storage/zfs-setup/"/>
         <updated>2023-02-25T22:11:26.524Z</updated>
@@ -120,13 +120,13 @@
               <div class="hide-on-wide" style="display: inline"><span style="margin-right: .4em">linux</span><span style="margin-right: .4em">filesystem</span></div>
             </div>
             <a class="item-content no-dot" href="https://szclsya.me/zh-cn/posts/storage/zfs-setup/">
-              <h1 class="item-title">ZFS 入门指北：规划与创建存储池</h1>
+              <h2 class="item-title">ZFS 入门指北：规划与创建存储池</h2>
               <p class="item-description">Put theory into practice!</p>
               <div class="badge hide-on-narrowest"><span>linux</span><span>filesystem</span></div>
             </a>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[回望 2021：寻道]]></title>
+        <title type="html"><![CDATA[8]]></title>
         <id>https://szclsya.me/zh-cn/posts/life/2021-recap/</id>
         <link href="https://szclsya.me/zh-cn/posts/life/2021-recap/"/>
         <updated>2023-02-25T22:11:26.525Z</updated>
@@ -135,13 +135,13 @@
               <div class="hide-on-wide" style="display: inline"></div>
             </div>
             <a class="item-content no-dot" href="https://szclsya.me/zh-cn/posts/life/2021-recap/">
-              <h1 class="item-title">回望 2021：寻道</h1>
+              <h2 class="item-title">回望 2021：寻道</h2>
               <p class="item-description">Меня мое сердце В тревожную даль зовёт</p>
               <div class="badge hide-on-narrowest"></div>
             </a>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[将博客部署于 CloudFlare Pages 上]]></title>
+        <title type="html"><![CDATA[9]]></title>
         <id>https://szclsya.me/zh-cn/posts/blog-story/mk2/use-cloudflare-pages/</id>
         <link href="https://szclsya.me/zh-cn/posts/blog-story/mk2/use-cloudflare-pages/"/>
         <updated>2023-02-25T22:11:26.526Z</updated>
@@ -150,7 +150,7 @@
               <div class="hide-on-wide" style="display: inline"><span style="margin-right: .4em">blog</span></div>
             </div>
             <a class="item-content no-dot" href="https://szclsya.me/zh-cn/posts/blog-story/mk2/use-cloudflare-pages/">
-              <h1 class="item-title">将博客部署于 CloudFlare Pages 上</h1>
+              <h2 class="item-title">将博客部署于 CloudFlare Pages 上</h2>
               <p class="item-description">Leo's Field, now hosted on CloudFlare data centers.</p>
               <div class="badge hide-on-narrowest"><span>blog</span></div>
             </a>]]></content>
