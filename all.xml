@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://feed-s.github.io/feeds/all.xml</id>
     <title>Combined feed</title>
-    <updated>2026-12-30T23:49:35.214Z</updated>
+    <updated>2026-12-31T13:27:27.324Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <entry>
         <title type="html"><![CDATA[Comparing kubernetes yaml files (Tristram)]]></title>
@@ -5794,6 +5794,23 @@
           </div>]]></content>
     </entry>
     <entry>
+        <title type="html"><![CDATA[请回答 2026 (大发贱志)]]></title>
+        <id>https://fatesinger.com/106538</id>
+        <link href="https://fatesinger.com/106538"/>
+        <updated>2026-12-31T13:27:11.604Z</updated>
+        <content type="html"><![CDATA[<h2 class="block-title" itemprop="headline">
+            <a href="https://fatesinger.com/106538" aria-label="请回答 2026" title="请回答 2026">请回答 2026</a>
+        </h2>
+        <div class="block-snippet" itemprop="about">
+            2027
+按照惯例，每年这个时候我都会写一篇跨年博客来大谈特谈，今年是第十五年，是不再跨年的第二年。
+今年虽然做了一些事，...        </div>
+        <div class="block-postMeta">
+            <a href="https://fatesinger.com/mankind" rel="category tag">人世间</a>            <span class="middotDivider"></span>
+            <time itemprop="datePublished" datetime="2026-12-31T15:57:36+08:00">发布于 5 小时前</time>
+        </div>]]></content>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[WordPress 主题 Neon (大发贱志)]]></title>
         <id>https://fatesinger.com/106682</id>
         <link href="https://fatesinger.com/106682"/>
@@ -5809,7 +5826,7 @@
 ...        </div>
         <div class="block-postMeta">
             <a href="https://fatesinger.com/themes" rel="category tag">WordPress 主题</a>            <span class="middotDivider"></span>
-            <time itemprop="datePublished" datetime="2026-12-11T17:22:09+08:00">发布于 19 天前</time>
+            <time itemprop="datePublished" datetime="2026-12-11T17:22:09+08:00">发布于 20 天前</time>
         </div>]]></content>
     </entry>
     <entry>
@@ -5938,21 +5955,6 @@ Zürich
         <div class="block-postMeta">
             <a href="https://fatesinger.com/getaway" rel="category tag">逍遥游</a>            <span class="middotDivider"></span>
             <time itemprop="datePublished" datetime="2026-11-07T00:47:34+08:00">发布于 1月前</time>
-        </div>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[GR IV Monochrome 简单上手体验 (大发贱志)]]></title>
-        <id>https://fatesinger.com/106453</id>
-        <link href="https://fatesinger.com/106453"/>
-        <updated>2026-10-09T12:05:07.719Z</updated>
-        <content type="html"><![CDATA[<h2 class="block-title" itemprop="headline">
-            <a href="https://fatesinger.com/106453" aria-label="GR IV Monochrome 简单上手体验" title="GR IV Monochrome 简单上手体验">GR IV Monochrome 简单上手体验</a>
-        </h2>
-        <div class="block-snippet" itemprop="about">
-            预售的时候还需要抢，只抢到了套餐2，觉得太贵不划算，就没付定金，估计实在是过于小众，过几天就放货了，还是标配，就下单了...        </div>
-        <div class="block-postMeta">
-            <a href="https://fatesinger.com/reviews" rel="category tag">Reviews</a>            <span class="middotDivider"></span>
-            <time itemprop="datePublished" datetime="2026-10-09T19:22:03+08:00">发布于 2月前</time>
         </div>]]></content>
     </entry>
     <entry>
